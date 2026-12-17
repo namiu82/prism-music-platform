@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <rect width="600" height="360" rx="10" fill="#F4F7F2" stroke="#26302B" stroke-width="3"/>
+  <rect width="600" height="74" rx="8" fill="#141917"/>
+  <text x="28" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#B8FF00">ĐẠI HỌC CÔNG NGHỆ THÔNG TIN — ĐHQG TP.HCM</text>
+  <text x="28" y="56" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">THẺ SINH VIÊN / STUDENT ID CARD</text>
+  <rect x="32" y="102" width="136" height="172" rx="6" fill="#DDE5D8" stroke="#9AA5A0" stroke-width="2"/>
+  <circle cx="100" cy="162" r="30" fill="#5E6B64"/>
+  <path d="M56 254 C56 218, 144 218, 144 254 Z" fill="#5E6B64"/>
+  <text x="196" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#5E6B64">Họ và tên:</text>
+  <text x="196" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#111815">PHẠM HOÀNG NAM</text>
+  <text x="196" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#5E6B64">Mã số sinh viên (MSSV):</text>
+  <text x="196" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#111815">22520918</text>
+  <text x="196" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#5E6B64">Ngành: Hệ thống Thông tin — Khóa 2022 - 2026</text>
+  <rect x="32" y="302" width="536" height="32" rx="4" fill="#E6EFE0"/>
+  <text x="48" y="323" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#2A571A">Hiệu lực đến: 08/2027 • Tài liệu mẫu phục vụ xác minh gói PRISM Sinh viên</text>
+</svg>

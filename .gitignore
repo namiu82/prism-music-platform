@@ -1,0 +1,37 @@
+# ==========================================
+# Cấu hình chứa thông tin nhạy cảm / môi trường
+# ==========================================
+config/database.php
+config/mail.php
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Bản sao lưu CSDL tự động & ảnh thẻ SV upload thật
+# ==========================================
+backups/*.sql
+uploads/student_cards/*.jpg
+uploads/student_cards/*.jpeg
+uploads/student_cards/*.png
+uploads/student_cards/*.webp
+
+# ==========================================
+# File rác hệ thống & IDE / Editor
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ==========================================
+# Thư mục thư viện & công cụ nội bộ
+# ==========================================
+vendor/
+node_modules/
+.agents/

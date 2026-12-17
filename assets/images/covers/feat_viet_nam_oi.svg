@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <rect width="480" height="300" fill="#8E2514"/>
+  <circle cx="400" cy="88" r="96" fill="#54140A" opacity="0.65"/>
+  <circle cx="400" cy="88" r="46" fill="#FBD34D" opacity="0.9"/>
+  <circle cx="400" cy="88" r="14" fill="#54140A"/>
+  <path d="M0 245 Q 140 205 270 242 T 480 226 L 480 300 L 0 300 Z" fill="#54140A"/>
+  <rect x="30" y="30" width="128" height="28" rx="6" fill="#54140A"/>
+  <text x="94" y="49" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#FBD34D" letter-spacing="1.2">TUYỂN TẬP</text>
+  <rect x="30" y="142" width="44" height="5" rx="2.5" fill="#FBD34D"/>
+  <text x="30" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">Việt Nam Ơi!</text>
+  <text x="30" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#E6ECE9">Âm nhạc Việt muôn sắc màu</text>
+  <text x="30" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FBD34D" letter-spacing="1">PRISM CURATED PLAYLIST</text>
+</svg>
